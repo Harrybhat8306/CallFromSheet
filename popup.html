@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html>
+<body style="width:250px;padding:10px;">
+  <input id="num" placeholder="Mobile Number" style="width:100%;">
+  <br><br>
+  <button id="call">📞 Call</button>
+
+  <script>
+    document.getElementById("call").onclick = () => {
+      let n = document.getElementById("num").value.trim();
+      if(n){
+        window.open("tel:" + n);
+      }
+    };
+  </script>
+</body>
+</html>
